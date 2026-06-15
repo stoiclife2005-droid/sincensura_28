@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Verdades que nadie te dice sobre el amor y la vida. Para él y para ella. Sin filtros. — @sincensura_28">
+<meta property="og:title" content="Sin Censura — La verdad sobre el amor, la vida y las relaciones">
+<meta property="og:description" content="Descarga gratis El Código de la Atracción y accede a contenido sin filtros.">
+<title>@sincensura_28 — Sin Filtros</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --red:   #CC0000;
+    --red2:  #ee0000;
+    --white: #FFFFFF;
+    --black: #000000;
+    --dark:  #0a0a0a;
+    --gray1: #111111;
+    --gray2: #1a1a1a;
+    --gray3: #333333;
+    --gray4: #666666;
+    --gray5: #999999;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ─────────────────────────────────── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(0,0,0,0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--gray2);
+    padding: 14px 40px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .nav-logo {
+    font-family: 'Anton', Impact, sans-serif;
+    font-size: 18px; letter-spacing: 3px; color: var(--white);
+    text-decoration: none;
+  }
+  .nav-logo span { color: var(--red); }
+  .nav-links { display: flex; gap: 32px; }
+  .nav-links a {
+    font-size: 12px; letter-spacing: 2px; color: var(--gray4);
+    text-decoration: none; text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--white); }
+  .nav-cta {
+    background: var(--red); color: var(--white) !important;
+    padding: 8px 20px; border-radius: 3px;
+    font-weight: 700 !important;
+  }
+  .nav-cta:hover { background: var(--red2) !important; color: var(--white) !important; }
+
+  /* ── HERO ─────────────────────────────────── */
+  #hero {
+    min-height: 100vh;
+    padding: 140px 40px 80px;
+    display: flex; align-items: center;
+    position: relative; overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0; z-index: 0;
+    background: linear-gradient(135deg, #000 60%, #0d0000 100%);
+  }
+  .hero-bg::before {
+    content: 'SC';
+    position: absolute; right: -60px; top: 50%;
+    transform: translateY(-50%);
+    font-family: 'Anton', Impact, sans-serif;
+    font-size: 420px; color: rgba(255,255,255,0.02);
+    pointer-events: none; user-select: none;
+  }
+  .hero-left-bar {
+    position: absolute; left: 0; top: 0; bottom: 0;
+    width: 6px; background: var(--red);
+  }
+  .hero-content { position: relative; z-index: 1; max-width: 800px; }
+  .hero-tag {
+    display: inline-block;
+    font-size: 11px; letter-spacing: 4px;
+    color: var(--red); text-transform: uppercase;
+    border: 1px solid var(--red);
+    padding: 4px 14px; border-radius: 2px;
+    margin-bottom: 32px;
+  }
+  .hero-title {
+    font-family: 'Anton', Impact, sans-serif;
+    font-size: clamp(48px, 8vw, 96px);
+    line-height: 0.95; letter-spacing: -1px;
+    margin-bottom: 24px;
+  }
+  .hero-title .red { color: var(--red); }
+  .hero-subtitle {
+    font-size: 18px; color: var(--gray5);
+    max-width: 520px; margin-bottom: 48px;
+    font-weight: 300; line-height: 1.7;
+  }
+  .hero-subtitle strong { color: var(--white); font-weight: 600; }
+  .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--red); color: var(--white);
+    padding: 16px 36px; border: none; border-radius: 3px;
+    font-family: 'Anton', sans-serif; font-size: 15px;
+    letter-spacing: 2px; cursor: pointer; text-decoration: none;
+    display: inline-block; transition: background 0.2s, transform 0.1s;
+  }
+  .btn-primary:hover { background: var(--red2); transform: translateY(-1px); }
+  .btn-secondary {
+    background: transparent; color: var(--white);
+    padding: 16px 36px; border: 1px solid var(--gray3);
+    border-radius: 3px; font-family: 'Anton', sans-serif;
+    font-size: 15px; letter-spacing: 2px; cursor: pointer;
+    text-decoration: none; display: inline-block;
+    transition: border-color 0.2s, transform 0.1s;
+  }
+  .btn-secondary:hover { border-color: var(--white); transform: translateY(-1px); }
+  .hero-stats {
+    display: flex; gap: 48px; margin-top: 64px;
+    padding-top: 48px; border-top: 1px solid var(--gray2);
+  }
+  .stat-item {}
+  .stat-num {
+    font-family: 'Anton', sans-serif; font-size: 36px;
+    color: var(--red); line-height: 1;
+  }
+  .stat-label { font-size: 11px; color: var(--gray4); letter-spacing: 2px; margin-top: 4px; }
+
+  /* ── SECTIONS COMMON ──────────────────────── */
+  section { padding: 100px 40px; }
+  .section-label {
+    font-size: 10px; letter-spacing: 5px; color: var(--red);
+    text-transform: uppercase; margin-bottom: 12px;
+  }
+  .section-title {
+    font-family: 'Anton', Impact, sans-serif;
+    font-size: clamp(36px, 5vw, 64px);
+    line-height: 1; margin-bottom: 16px;
+  }
+  .section-title .red { color: var(--red); }
+  .section-sub {
+    font-size: 16px; color: var(--gray5); max-width: 560px;
+    font-weight: 300; line-height: 1.8; margin-bottom: 56px;
+  }
+  .divider { width: 60px; height: 3px; background: var(--red); margin: 20px 0 40px; }
+
+  /* ── FREE EBOOK ───────────────────────────── */
+  #free-ebook { background: var(--dark); }
+  .ebook-free-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 80px; align-items: center; max-width: 1100px; margin: 0 auto;
+  }
+  .ebook-cover-free {
+    background: var(--black);
+    border: 1px solid var(--gray2);
+    border-left: 4px solid var(--red);
+    padding: 48px 40px;
+    position: relative; overflow: hidden;
+  }
+  .ebook-cover-free::before {
+    content: 'EL CÓDIGO';
+    position: absolute; bottom: -20px; right: -10px;
+    font-family: 'Anton', sans-serif; font-size: 72px;
+    color: rgba(255,255,255,0.03); pointer-events: none;
+  }
+  .ebook-tag-free {
+    display: inline-block; background: var(--red);
+    font-family: 'Anton', sans-serif; font-size: 10px;
+    letter-spacing: 3px; padding: 4px 12px; margin-bottom: 24px;
+  }
+  .ebook-title-free {
+    font-family: 'Anton', Impact, sans-serif;
+    font-size: 42px; line-height: 1; margin-bottom: 8px;
+  }
+  .ebook-title-free .red { color: var(--red); }
+  .ebook-subtitle-free { font-size: 13px; color: var(--gray4); margin-bottom: 32px; }
+  .ebook-chapters { list-style: none; }
+  .ebook-chapters li {
+    font-size: 13px; color: var(--gray5); padding: 8px 0;
+    border-bottom: 1px solid var(--gray2);
+    display: flex; align-items: center; gap: 10px;
+  }
+  .ebook-chapters li::before { content: '→'; color: var(--red); font-weight: 700; }
+
+  /* Form */
+  .form-side {}
+  .form-headline {
+    font-family: 'Anton', sans-serif; font-size: 28px;
+    margin-bottom: 8px; line-height: 1.1;
+  }
+  .form-headline span { color: var(--red); }
+  .form-desc { font-size: 14px; color: var(--gray4); margin-bottom: 32px; line-height: 1.7; }
+  .email-form { display: flex; flex-direction: column; gap: 14px; }
+  .form-input {
+    background: var(--gray1); border: 1px solid var(--gray2);
+    color: var(--white); padding: 16px 20px; font-size: 15px;
+    border-radius: 3px; outline: none;
+    transition: border-color 0.2s;
+    font-family: 'Inter', sans-serif;
+  }
+  .form-input:focus { border-color: var(--red); }
+  .form-input::placeholder { color: var(--gray4); }
+  .btn-form {
+    background: var(--red); color: var(--white);
+    padding: 16px; border: none; border-radius: 3px;
+    font-family: 'Anton', sans-serif; font-size: 14px;
+    letter-spacing: 2px; cursor: pointer;
+    transition: background 0.2s;
+  }
+  .btn-form:hover { background: var(--red2); }
+  .form-note { font-size: 11px; color: var(--gray4); margin-top: 4px; }
+
+  /* Thank you state */
+  .thank-you {
+    display: none;
+    background: var(--gray1); border: 1px solid var(--red);
+    border-radius: 3px; padding: 32px;
+    text-align: center;
+  }
+  .thank-you h3 {
+    font-family: 'Anton', sans-serif; font-size: 24px;
+    color: var(--red); margin-bottom: 8px;
+  }
+  .thank-you p { color: var(--gray5); font-size: 14px; margin-bottom: 20px; }
+  .btn-download-ebook {
+    display: inline-block; background: var(--red); color: var(--white);
+    padding: 14px 32px; border-radius: 3px; text-decoration: none;
+    font-family: 'Anton', sans-serif; font-size: 14px; letter-spacing: 2px;
+    transition: background 0.2s;
+  }
+  .btn-download-ebook:hover { background: var(--red2); }
+
+  /* ── PAID EBOOK ───────────────────────────── */
+  #paid-ebook { background: var(--black); }
+  .paid-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 80px; align-items: center; max-width: 1100px; margin: 0 auto;
+  }
+  .paid-left {}
+  .paid-cover {
+    background: var(--black);
+    border: 1px solid var(--gray2);
+    padding: 56px 48px;
+    position: relative; overflow: hidden;
+  }
+  .paid-cover::after {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: var(--red);
+  }
+  .paid-cover::before {
+    content: 'DAÑO';
+    position: absolute; bottom: -10px; right: -5px;
+    font-family: 'Anton', sans-serif; font-size: 90px;
+    color: rgba(204,0,0,0.06); pointer-events: none;
+  }
+  .price-badge {
+    display: inline-block; background: var(--red);
+    font-family: 'Anton', sans-serif; font-size: 22px;
+    padding: 6px 18px; margin-bottom: 24px; letter-spacing: 1px;
+  }
+  .paid-title {
+    font-family: 'Anton', Impact, sans-serif;
+    font-size: 52px; line-height: 0.95; margin-bottom: 8px;
+  }
+  .paid-title .red { color: var(--red); }
+  .paid-tagline { font-size: 13px; color: var(--gray4); margin-bottom: 8px; }
+
+  .paid-content {}
+  .paid-intro { font-size: 16px; color: var(--gray5); line-height: 1.8; margin-bottom: 36px; }
+  .paid-topics { list-style: none; margin-bottom: 40px; }
+  .paid-topics li {
+    display: flex; gap: 14px; align-items: flex-start;
+    padding: 12px 0; border-bottom: 1px solid var(--gray2);
+  }
+  .topic-num {
+    font-family: 'Anton', sans-serif; font-size: 12px;
+    color: var(--red); min-width: 24px; padding-top: 2px;
+  }
+  .topic-text {}
+  .topic-title { font-size: 14px; font-weight: 600; margin-bottom: 2px; }
+  .topic-desc { font-size: 12px; color: var(--gray4); }
+  .btn-gumroad {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--red); color: var(--white);
+    padding: 18px 40px; border-radius: 3px; text-decoration: none;
+    font-family: 'Anton', sans-serif; font-size: 16px; letter-spacing: 2px;
+    transition: background 0.2s, transform 0.1s;
+  }
+  .btn-gumroad:hover { background: var(--red2); transform: translateY(-2px); }
+  .gumroad-note { font-size: 12px; color: var(--gray4); margin-top: 12px; }
+
+  /* ── COACHING ─────────────────────────────── */
+  #coaching { background: var(--dark); }
+  .coaching-inner { max-width: 900px; margin: 0 auto; }
+  .coaching-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 48px; }
+  .coaching-card {
+    background: var(--gray1); border: 1px solid var(--gray2);
+    border-radius: 4px; padding: 36px 32px;
+    position: relative; overflow: hidden;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .coaching-card:hover { border-color: var(--red); transform: translateY(-3px); }
+  .coaching-card.featured { border-color: var(--red); }
+  .coaching-card.featured::before {
+    content: 'MÁS POPULAR';
+    position: absolute; top: 14px; right: 14px;
+    font-family: 'Anton', sans-serif; font-size: 9px;
+    letter-spacing: 2px; color: var(--red); border: 1px solid var(--red);
+    padding: 2px 8px;
+  }
+  .session-type {
+    font-size: 10px; letter-spacing: 4px; color: var(--red);
+    text-transform: uppercase; margin-bottom: 12px;
+  }
+  .session-duration {
+    font-family: 'Anton', sans-serif; font-size: 42px;
+    line-height: 1; margin-bottom: 4px;
+  }
+  .session-label { font-size: 12px; color: var(--gray4); margin-bottom: 20px; }
+  .session-price {
+    font-family: 'Anton', sans-serif; font-size: 28px;
+    color: var(--red); margin-bottom: 20px;
+  }
+  .session-perks { list-style: none; margin-bottom: 28px; }
+  .session-perks li {
+    font-size: 13px; color: var(--gray5); padding: 5px 0;
+    display: flex; gap: 8px;
+  }
+  .session-perks li::before { content: '✓'; color: var(--red); }
+  .btn-calendly {
+    display: block; background: var(--gray2); color: var(--white);
+    padding: 12px; border-radius: 3px; text-decoration: none;
+    font-family: 'Anton', sans-serif; font-size: 12px;
+    letter-spacing: 2px; text-align: center;
+    transition: background 0.2s;
+  }
+  .btn-calendly:hover { background: var(--red); }
+  .coaching-card.featured .btn-calendly { background: var(--red); }
+  .coaching-card.featured .btn-calendly:hover { background: var(--red2); }
+  .coaching-note {
+    text-align: center; font-size: 13px; color: var(--gray4); line-height: 1.7;
+  }
+  .coaching-note a { color: var(--red); text-decoration: none; }
+  .coaching-note a:hover { text-decoration: underline; }
+
+  /* ── INSTAGRAM CTA ────────────────────────── */
+  #instagram {
+    background: var(--black);
+    text-align: center; padding: 100px 40px;
+    position: relative; overflow: hidden;
+  }
+  #instagram::before {
+    content: '@SINCENSURA_28';
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+    font-family: 'Anton', sans-serif; font-size: 120px;
+    color: rgba(255,255,255,0.015); white-space: nowrap;
+    pointer-events: none;
+  }
+  .ig-inner { position: relative; z-index: 1; }
+  .ig-title {
+    font-family: 'Anton', Impact, sans-serif;
+    font-size: clamp(36px, 5vw, 72px); line-height: 1;
+    margin-bottom: 16px;
+  }
+  .ig-title .red { color: var(--red); }
+  .ig-sub { font-size: 16px; color: var(--gray4); margin-bottom: 40px; }
+  .ig-handle {
+    display: inline-block;
+    font-family: 'Anton', sans-serif; font-size: 18px;
+    letter-spacing: 4px; color: var(--white);
+    border: 2px solid var(--red); padding: 14px 40px;
+    text-decoration: none; border-radius: 3px;
+    transition: background 0.2s, transform 0.1s;
+  }
+  .ig-handle:hover { background: var(--red); transform: translateY(-2px); }
+
+  /* ── FOOTER ───────────────────────────────── */
+  footer {
+    background: var(--dark);
+    border-top: 1px solid var(--gray2);
+    padding: 40px;
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 16px;
+  }
+  .footer-logo {
+    font-family: 'Anton', sans-serif; font-size: 16px;
+    letter-spacing: 3px; color: var(--white);
+  }
+  .footer-logo span { color: var(--red); }
+  .footer-copy { font-size: 11px; color: var(--gray4); }
+  .footer-ig { font-size: 11px; color: var(--gray4); }
+  .footer-ig a { color: var(--red); text-decoration: none; }
+
+  /* ── RESPONSIVE ───────────────────────────── */
+  @media (max-width: 900px) {
+    nav { padding: 14px 20px; }
+    .nav-links { display: none; }
+    section { padding: 80px 24px; }
+    #hero { padding: 120px 24px 60px; }
+    .hero-stats { gap: 24px; }
+    .ebook-free-grid, .paid-grid { grid-template-columns: 1fr; gap: 48px; }
+    .coaching-cards { grid-template-columns: 1fr; }
+    footer { flex-direction: column; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">SIN<span>CENSURA</span></a>
+  <div class="nav-links">
+    <a href="#free-ebook">Guía Gratis</a>
+    <a href="#paid-ebook">Ebook</a>
+    <a href="#coaching">Sesiones</a>
+    <a href="#instagram">Instagram</a>
+    <a href="#free-ebook" class="nav-cta">DESCARGA GRATIS</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-left-bar"></div>
+  <div class="hero-content">
+    <div class="hero-tag">@sincensura_28</div>
+    <h1 class="hero-title">
+      NADIE TE DIJO<br>
+      LA VERDAD<br>
+      <span class="red">SOBRE EL AMOR.</span>
+    </h1>
+    <p class="hero-subtitle">
+      Verdades sin filtros sobre relaciones, dating y la vida.<br>
+      <strong>Para él y para ella.</strong> Sin endulzar nada.
+    </p>
+    <div class="hero-buttons">
+      <a href="#free-ebook" class="btn-primary">DESCARGA GUÍA GRATIS →</a>
+      <a href="#paid-ebook" class="btn-secondary">VER EBOOK $15</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">4</div>
+        <div class="stat-label">Posts diarios</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">2</div>
+        <div class="stat-label">Ebooks disponibles</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">0</div>
+        <div class="stat-label">Filtros</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FREE EBOOK -->
+<section id="free-ebook">
+  <div class="ebook-free-grid">
+    <!-- Book preview -->
+    <div>
+      <div class="section-label">DESCARGA GRATUITA</div>
+      <div class="ebook-cover-free">
+        <div class="ebook-tag-free">GRATIS</div>
+        <div class="ebook-title-free">EL CÓDIGO<br><span class="red">DE LA<br>ATRACCIÓN</span></div>
+        <div class="ebook-subtitle-free">Guía para conectar de verdad en un mundo superficial</div>
+        <ul class="ebook-chapters">
+          <li>Por qué fallamos en el dating moderno</li>
+          <li>Lo que los hombres necesitan entender</li>
+          <li>Lo que las mujeres necesitan entender</li>
+          <li>Conexión real vs. atracción vacía</li>
+          <li>Los 7 errores que destruyen relaciones</li>
+          <li>10 verdades sin filtros</li>
+        </ul>
+      </div>
+    </div>
+    <!-- Form -->
+    <div class="form-side">
+      <div class="form-headline">RECIBE TU<br><span>GUÍA GRATIS</span><br>AHORA.</div>
+      <div class="form-desc">Ingresa tu email y descarga inmediatamente. Sin spam. Sin rodeos.</div>
+
+      <!-- Form: submits to formsubmit.co → your gmail, then reveals download -->
+      <form class="email-form" id="freeForm"
+            action="https://formsubmit.co/stoiclife2005@gmail.com"
+            method="POST"
+            target="hidden_iframe"
+            onsubmit="handleFreeForm(event)">
+        <input type="hidden" name="_subject" value="Nueva descarga — El Código de la Atracción">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="box">
+        <input class="form-input" type="text" name="name" placeholder="Tu nombre" required>
+        <input class="form-input" type="email" name="email" placeholder="Tu email" required>
+        <button type="submit" class="btn-form">QUIERO MI GUÍA GRATIS →</button>
+        <p class="form-note">📩 Tu información es privada. Solo usada para entregarte la guía.</p>
+      </form>
+      <iframe name="hidden_iframe" style="display:none;"></iframe>
+
+      <!-- Thank you + download (shown after submit) -->
+      <div class="thank-you" id="thankYou">
+        <h3>¡LISTO!</h3>
+        <p>Tu guía está lista. Haz clic abajo para descargarla ahora.</p>
+        <a href="ElCodigoDeLaAtraccion_sincensura28.pdf" download class="btn-download-ebook">
+          ⬇ DESCARGAR AHORA
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAID EBOOK -->
+<section id="paid-ebook">
+  <div class="paid-grid">
+    <div class="paid-cover">
+      <div class="price-badge">$15 USD</div>
+      <div class="paid-title">ADICTOS<br><span class="red">AL DAÑO</span></div>
+      <div class="paid-tagline">La psicología detrás de la infidelidad,<br>el narcisismo y las relaciones que destruyen.</div>
+    </div>
+    <div class="paid-content">
+      <div class="section-label">EBOOK DE PAGO</div>
+      <div class="divider"></div>
+      <p class="paid-intro">No está escrito para validarte. Está escrito para que entiendas de verdad qué está pasando en las relaciones que más te han marcado — y por qué sigues repitiendo los mismos patrones.</p>
+      <ul class="paid-topics">
+        <li>
+          <span class="topic-num">01</span>
+          <div class="topic-text">
+            <div class="topic-title">Por qué las mujeres son infieles</div>
+            <div class="topic-desc">Las 6 razones reales que nadie dice en voz alta</div>
+          </div>
+        </li>
+        <li>
+          <span class="topic-num">02</span>
+          <div class="topic-text">
+            <div class="topic-title">Por qué los hombres son infieles</div>
+            <div class="topic-desc">Más allá del cliché de siempre</div>
+          </div>
+        </li>
+        <li>
+          <span class="topic-num">03</span>
+          <div class="topic-text">
+            <div class="topic-title">Narcisismo y relaciones tóxicas</div>
+            <div class="topic-desc">El ciclo completo, 10 señales y los 4 tipos</div>
+          </div>
+        </li>
+        <li>
+          <span class="topic-num">04</span>
+          <div class="topic-text">
+            <div class="topic-title">Cómo superar lo que te marcó</div>
+            <div class="topic-desc">Las 6 fases reales + lo que funciona y lo que no</div>
+          </div>
+        </li>
+        <li>
+          <span class="topic-num">★</span>
+          <div class="topic-text">
+            <div class="topic-title">BONUS: Los patrones que repetimos</div>
+            <div class="topic-desc">Por qué siempre atraemos lo mismo</div>
+          </div>
+        </li>
+      </ul>
+      <a href="https://stoicmind328.gumroad.com/l/mdmfs" target="_blank" class="btn-gumroad">
+        COMPRAR AHORA — $15 USD →
+      </a>
+      <p class="gumroad-note">Pago seguro vía Gumroad. Descarga instantánea en PDF.</p>
+    </div>
+  </div>
+</section>
+
+<!-- COACHING -->
+<section id="coaching">
+  <div class="coaching-inner">
+    <div class="section-label">SESIONES 1 A 1</div>
+    <h2 class="section-title">HABLEMOS<br><span class="red">EN PERSONA.</span></h2>
+    <div class="divider"></div>
+    <p class="section-sub">Si algo de lo que lees resonó contigo y quieres trabajarlo en profundidad, agenda una llamada directa. Sin scripts. Sin guiones. Solo verdad.</p>
+
+    <div class="coaching-cards">
+      <div class="coaching-card">
+        <div class="session-type">Consulta Express</div>
+        <div class="session-duration">30</div>
+        <div class="session-label">MINUTOS</div>
+        <div class="session-price">$35 USD</div>
+        <ul class="session-perks">
+          <li>Para una situación específica</li>
+          <li>Claridad en una sola sesión</li>
+          <li>Por videollamada o audio</li>
+          <li>Respuesta directa, sin rodeos</li>
+        </ul>
+        <a href="https://instagram.com/sincensura_28" target="_blank" class="btn-calendly">
+          AGENDAR POR DM →
+        </a>
+      </div>
+
+      <div class="coaching-card featured">
+        <div class="session-type">Sesión Completa</div>
+        <div class="session-duration">60</div>
+        <div class="session-label">MINUTOS</div>
+        <div class="session-price">$60 USD</div>
+        <ul class="session-perks">
+          <li>Trabajo profundo en tus patrones</li>
+          <li>Plan de acción concreto</li>
+          <li>Por videollamada o audio</li>
+          <li>Seguimiento post-sesión</li>
+        </ul>
+        <a href="https://instagram.com/sincensura_28" target="_blank" class="btn-calendly">
+          AGENDAR POR DM →
+        </a>
+      </div>
+    </div>
+
+    <p class="coaching-note">
+      Para agendar tu sesión escríbeme directamente a Instagram:
+      <a href="https://instagram.com/sincensura_28" target="_blank">@sincensura_28</a>
+      &nbsp;·&nbsp; o al email:
+      <a href="mailto:stoiclife2005@gmail.com">stoiclife2005@gmail.com</a>
+    </p>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section id="instagram">
+  <div class="ig-inner">
+    <div class="section-label">SÍGUEME</div>
+    <h2 class="ig-title">4 POSTS<br>DIARIOS.<br><span class="red">SIN FILTROS.</span></h2>
+    <p class="ig-sub">Contenido sobre dating, psicología y vida — todos los días, para él y para ella.</p>
+    <a href="https://instagram.com/sincensura_28" target="_blank" class="ig-handle">
+      @SINCENSURA_28
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">SIN<span>CENSURA</span><span style="color:#333;font-size:12px;margin-left:4px;">_28</span></div>
+  <div class="footer-copy">© 2025 @sincensura_28 · Todos los derechos reservados</div>
+  <div class="footer-ig">Instagram: <a href="https://instagram.com/sincensura_28" target="_blank">@sincensura_28</a></div>
+</footer>
+
+<script>
+function handleFreeForm(e) {
+  // Let the form submit in background (hidden iframe)
+  // Then show thank you section
+  setTimeout(() => {
+    document.getElementById('freeForm').style.display = 'none';
+    document.getElementById('thankYou').style.display = 'block';
+  }, 800);
+}
+
+// Smooth scroll for all anchor links
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    const el = document.querySelector(a.getAttribute('href'));
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+</script>
+</body>
+</html>
