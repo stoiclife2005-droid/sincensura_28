@@ -224,9 +224,12 @@
   /* Thank you state */
   .thank-you {
     display: none;
-    background: var(--gray1); border: 1px solid var(--red);
-    border-radius: 3px; padding: 32px;
+    border-radius: 3px;
     text-align: center;
+  }
+  .thank-you-top {
+    background: var(--gray1); border: 1px solid var(--red);
+    border-radius: 3px; padding: 32px; margin-bottom: 20px;
   }
   .thank-you h3 {
     font-family: 'Anton', sans-serif; font-size: 24px;
@@ -240,6 +243,67 @@
     transition: background 0.2s;
   }
   .btn-download-ebook:hover { background: var(--red2); }
+
+  /* Upsell block */
+  .upsell-block {
+    background: var(--black);
+    border: 1px solid var(--gray2);
+    border-left: 4px solid var(--red);
+    border-radius: 3px;
+    padding: 28px 28px 24px;
+    text-align: left;
+    position: relative;
+    overflow: hidden;
+  }
+  .upsell-block::before {
+    content: 'OFERTA';
+    position: absolute; top: 14px; right: 14px;
+    font-family: 'Anton', sans-serif; font-size: 9px;
+    letter-spacing: 3px; color: var(--red);
+    border: 1px solid var(--red); padding: 2px 8px;
+  }
+  .upsell-title {
+    font-family: 'Anton', sans-serif;
+    font-size: 11px; letter-spacing: 3px;
+    color: var(--gray4); margin-bottom: 10px;
+  }
+  .upsell-headline {
+    font-family: 'Anton', sans-serif;
+    font-size: 26px; line-height: 1; margin-bottom: 10px;
+  }
+  .upsell-headline span { color: var(--red); }
+  .upsell-copy {
+    font-size: 13px; color: var(--gray5);
+    line-height: 1.7; margin-bottom: 20px;
+  }
+  .upsell-copy strong { color: var(--white); }
+  .upsell-topics {
+    list-style: none; margin-bottom: 20px;
+  }
+  .upsell-topics li {
+    font-size: 12px; color: var(--gray4);
+    padding: 4px 0; display: flex; gap: 8px;
+  }
+  .upsell-topics li::before { content: '→'; color: var(--red); }
+  .upsell-bottom {
+    display: flex; align-items: center;
+    justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  }
+  .upsell-price {
+    font-family: 'Anton', sans-serif;
+    font-size: 28px; color: var(--red);
+  }
+  .btn-upsell {
+    display: inline-block; background: var(--red); color: var(--white);
+    padding: 12px 28px; border-radius: 3px; text-decoration: none;
+    font-family: 'Anton', sans-serif; font-size: 13px; letter-spacing: 2px;
+    transition: background 0.2s;
+  }
+  .btn-upsell:hover { background: var(--red2); }
+  .upsell-note {
+    font-size: 10px; color: var(--gray4);
+    text-align: center; margin-top: 10px;
+  }
 
   /* ── PAID EBOOK ───────────────────────────── */
   #paid-ebook { background: var(--black); }
@@ -507,13 +571,42 @@
       </form>
       <iframe name="hidden_iframe" style="display:none;"></iframe>
 
-      <!-- Thank you + download (shown after submit) -->
+      <!-- Thank you + download + upsell (shown after submit) -->
       <div class="thank-you" id="thankYou">
-        <h3>¡LISTO!</h3>
-        <p>Tu guía está lista. Haz clic abajo para descargarla ahora.</p>
-        <a href="ElCodigoDeLaAtraccion_sincensura28.pdf" download class="btn-download-ebook">
-          ⬇ DESCARGAR AHORA
-        </a>
+
+        <!-- Download -->
+        <div class="thank-you-top">
+          <h3>¡LISTO!</h3>
+          <p>Tu guía está lista. Haz clic abajo para descargarla ahora.</p>
+          <a href="ElCodigoDeLaAtraccion_sincensura28.pdf" download class="btn-download-ebook">
+            ⬇ DESCARGAR AHORA
+          </a>
+        </div>
+
+        <!-- Upsell -->
+        <div class="upsell-block">
+          <div class="upsell-title">Y SI ESTO RESONÓ CONTIGO...</div>
+          <div class="upsell-headline">ADICTOS<br><span>AL DAÑO</span></div>
+          <p class="upsell-copy">
+            Va mucho más profundo. Si la guía gratis te abrió los ojos,
+            este libro te los deja <strong>sin posibilidad de cerrarlos.</strong>
+            Infidelidad, narcisismo, relaciones que destruyen — y cómo salir de ellas.
+          </p>
+          <ul class="upsell-topics">
+            <li>Por qué las mujeres y los hombres son infieles — las razones reales</li>
+            <li>Personalidades narcisistas: cómo reconocerlas antes de que sea tarde</li>
+            <li>Las 6 fases reales para superar lo que te marcó</li>
+            <li>BONUS: Los 4 patrones que seguimos repitiendo</li>
+          </ul>
+          <div class="upsell-bottom">
+            <div class="upsell-price">$15 USD</div>
+            <a href="https://stoicmind328.gumroad.com/l/mdmfs" target="_blank" class="btn-upsell">
+              QUIERO ESTE LIBRO →
+            </a>
+          </div>
+          <p class="upsell-note">Descarga instantánea · Pago seguro vía Gumroad</p>
+        </div>
+
       </div>
     </div>
   </div>
